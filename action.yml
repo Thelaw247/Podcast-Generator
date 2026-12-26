@@ -1,4 +1,4 @@
-name: "Podcast-Generator"
+name: "YAML-to-Podcast"
 author: "De Wet Luus"
 description: "Generates a feed for a podcast from a YAML file"
 
